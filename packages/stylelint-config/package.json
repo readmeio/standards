@@ -2,25 +2,23 @@
   "name": "@readme/stylelint-config",
   "version": "9.0.5",
   "description": "ReadMe coding standards for styles",
-  "main": "src/index.js",
-  "scripts": {
-    "lint": "biome check .",
-    "lint:fix": "biome check --write .",
-    "test": "vitest run"
+  "homepage": "https://github.com/readmeio/standards",
+  "bugs": {
+    "url": "https://github.com/readmeio/standards/issues"
   },
-  "engines": {
-    "node": ">=20.19.0"
-  },
+  "license": "MIT",
+  "author": "Engineers <engineers@readme.com>",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/readmeio/standards.git"
   },
-  "author": "Engineers <engineers@readme.com>",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/readmeio/standards/issues"
+  "main": "src/index.js",
+  "scripts": {
+    "format": "oxfmt",
+    "lint": "oxlint . && oxfmt --check",
+    "lint:fix": "oxlint --fix . && oxfmt",
+    "test": "vitest run"
   },
-  "homepage": "https://github.com/readmeio/standards",
   "dependencies": {
     "stylelint": "^17.16.0",
     "stylelint-config-css-modules": "^4.6.0",
@@ -29,16 +27,16 @@
     "stylelint-config-standard-scss": "^17.0.0",
     "stylelint-order": "^8.1.2"
   },
+  "devDependencies": {
+    "@readme/oxlint-config": "^15.0.10",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.90.0",
+    "vitest": "^5.1.2"
+  },
   "peerDependencies": {
     "postcss": "^8.4.12"
   },
-  "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@readme/standards": "^2.4.7",
-    "vitest": "^5.1.2"
-  },
-  "prettier": "@readme/standards/prettier",
-  "optionalDependencies": {
-    "@biomejs/biome": "^2.6.4"
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
