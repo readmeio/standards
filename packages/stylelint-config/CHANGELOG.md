@@ -1,5 +1,11 @@
 # @readme/stylelint-config
 
+## 9.0.6
+
+### Patch Changes
+
+- c71a630: chore: moving development linting from Biome to Oxlint and Oxfmt
+
 ## 9.0.5
 
 ### Patch Changes

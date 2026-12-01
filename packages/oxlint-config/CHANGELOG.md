@@ -1,5 +1,15 @@
 # @readme/oxlint-config
 
+## 15.1.0
+
+### Minor Changes
+
+- c4a65da: Re-enabling our preferences for the `vitest/padding-around-*` ruleset now that they're supported.
+
+### Patch Changes
+
+- e2a38d7: chore(deps): bump oxfmt from 0.75.0 to 0.80.0 in /packages/oxlint-config in the minor-production-deps group
+
 ## 15.0.10
 
 ### Patch Changes

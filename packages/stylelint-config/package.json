@@ -1,6 +1,6 @@
 {
   "name": "@readme/stylelint-config",
-  "version": "9.0.5",
+  "version": "9.0.6",
   "description": "ReadMe coding standards for styles",
   "homepage": "https://github.com/readmeio/standards",
   "bugs": {
@@ -28,7 +28,7 @@
     "stylelint-order": "^8.1.2"
   },
   "devDependencies": {
-    "@readme/oxlint-config": "^15.0.10",
+    "@readme/oxlint-config": "^15.1.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "vitest": "^5.1.2"
