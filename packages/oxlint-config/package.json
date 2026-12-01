@@ -44,7 +44,7 @@
     "eslint-plugin-perfectionist": "^5.13.0",
     "eslint-plugin-readme": "^15.0.10",
     "eslint-plugin-you-dont-need-lodash-underscore": "^6.14.0",
-    "oxfmt": "^0.75.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.90.0"
   }
 }
