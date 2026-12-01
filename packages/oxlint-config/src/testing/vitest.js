@@ -11,10 +11,14 @@ const eslintPluginViestRules = {
     'vitest/consistent-test-filename': 'warn',
     'vitest/consistent-test-it': 'warn',
     'vitest/consistent-vitest-vi': 'warn',
+
     'vitest/expect-expect': 'warn',
+
     'vitest/hoisted-apis-on-top': 'warn',
+
     'vitest/max-expects': 'warn',
     'vitest/max-nested-describe': 'warn',
+
     'vitest/no-alias-methods': 'warn',
     'vitest/no-commented-out-tests': 'warn',
     'vitest/no-conditional-expect': 'warn',
@@ -37,15 +41,14 @@ const eslintPluginViestRules = {
     'vitest/no-test-return-statement': 'warn',
     'vitest/no-unneeded-async-expect-function': 'warn',
 
-    /** @fixme Oxlint doesn't support these `padding-*` rule yet. https://github.com/oxc-project/oxc/issues/4656 */
     'vitest/padding-around-after-all-blocks': 'warn',
-    // 'vitest/padding-around-after-each-blocks': 'warn',
-    // 'vitest/padding-around-all': 'warn',
-    // 'vitest/padding-around-before-all-blocks': 'warn',
-    // 'vitest/padding-around-before-each-blocks': 'warn',
-    // 'vitest/padding-around-describe-blocks': 'warn',
-    // 'vitest/padding-around-expect-groups': 'warn',
-    // 'vitest/padding-around-test-blocks': 'warn',
+    'vitest/padding-around-after-each-blocks': 'warn',
+    'vitest/padding-around-all': 'warn',
+    'vitest/padding-around-before-all-blocks': 'warn',
+    'vitest/padding-around-before-each-blocks': 'warn',
+    'vitest/padding-around-describe-blocks': 'warn',
+    'vitest/padding-around-expect-groups': 'warn',
+    'vitest/padding-around-test-blocks': 'warn',
 
     'vitest/prefer-called-exactly-once-with': 'warn',
     'vitest/prefer-called-once': 'off',
