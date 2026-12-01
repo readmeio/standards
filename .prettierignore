@@ -1,3 +1,4 @@
 *CHANGELOG.md
 .changeset/
 packages/oxlint-config
+packages/stylelint-config

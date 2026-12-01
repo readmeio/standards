@@ -6,8 +6,8 @@ import { beforeEach, describe, expect, it } from 'vitest';
 
 import * as config from '../src';
 
-const invalidScss = fs.readFileSync(path.join(__dirname, './invalid.scss'), 'utf-8');
-const validScss = fs.readFileSync(path.join(__dirname, './valid.scss'), 'utf-8');
+const invalidScss = fs.readFileSync(path.join(import.meta.dirname, './invalid.scss'), 'utf-8');
+const validScss = fs.readFileSync(path.join(import.meta.dirname, './valid.scss'), 'utf-8');
 
 describe('stylelint-config', () => {
   let data;
