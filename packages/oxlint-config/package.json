@@ -41,10 +41,10 @@
     "test": "npm run lint && npm run format"
   },
   "dependencies": {
-    "eslint-plugin-perfectionist": "^5.13.0",
+    "eslint-plugin-perfectionist": "^5.14.0",
     "eslint-plugin-readme": "^15.0.10",
     "eslint-plugin-you-dont-need-lodash-underscore": "^6.14.0",
     "oxfmt": "^0.80.0",
-    "oxlint": "^1.90.0"
+    "oxlint": "^1.95.0"
   }
 }
