@@ -1,3 +1,4 @@
+const { fixupConfigRules } = require('@eslint/compat');
 const jsxA11yPlugin = require('eslint-plugin-jsx-a11y');
 const reactPlugin = require('eslint-plugin-react');
 const reactHooksPlugin = require('eslint-plugin-react-hooks');
@@ -6,7 +7,9 @@ const globals = require('globals');
 
 module.exports = [
   jsxA11yPlugin.flatConfigs.recommended,
-  reactPlugin.configs.flat.recommended,
+  // `eslint-plugin-react` 7 still calls `context.getFilename()`, which ESLint 10 removed.
+  // `@eslint/compat` puts that method back so `settings.react.version: 'detect'` keeps working.
+  ...fixupConfigRules(reactPlugin.configs.flat.recommended),
   reactHooksPlugin.configs.flat.recommended,
 
   // readme react config (already flat format from eslint-plugin conversion)
