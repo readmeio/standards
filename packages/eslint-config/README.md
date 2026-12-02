@@ -8,8 +8,6 @@ Core coding standards for ReadMe projects.
 
 ## Installation
 
-This config requires [ESLint](https://www.npmjs.com/package/eslint) 10, [Prettier](https://www.npmjs.com/package/prettier) 3, and Node.js `^20.19.0 || ^22.13.0 || >=24`.
-
 You'll need to install [`ESLint`](https://www.npmjs.com/package/eslint) and [`Prettier`](https://www.npmjs.com/package/prettier) into your project. Use this shortcut to install them alongside the config (if using **npm 5+**):
 
 ```sh
@@ -24,26 +22,13 @@ npm install --save-dev @readme/eslint-config
 
 ## Usage
 
-Create an `eslint.config.js` file with the following contents:
+Create a `.eslintrc` file with the following contents:
 
 ```js
-const readme = require('@readme/eslint-config');
-
-module.exports = [...readme];
-```
-
-`eslint-plugin-react` and `eslint-plugin-jsx-a11y` do not yet declare an ESLint 10 peer dependency. npm installs this config with a peer warning. If installation fails, add this to your `package.json` so those plugins resolve against the ESLint 10 you installed:
-
-```json
 {
-  "overrides": {
-    "eslint-plugin-jsx-a11y": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-react": {
-      "eslint": "$eslint"
-    }
-  }
+  "extends": [
+    "@readme/eslint-config"
+  ]
 }
 ```
 
@@ -57,7 +42,7 @@ module.exports = [...readme];
 ### Specialties
 
 > **Note**
-> If you use one of these, spread it after `@readme/eslint-config`.
+> If you use one, or both of these, you should also extend `@readme/eslint-config`.
 
 <!-- prettier-ignore -->
 | Config | Description |

@@ -8,7 +8,7 @@ An ESLint plugin providing custom rules for ReadMe's coding standards.
 
 ## Requirements
 
-ESLint 10 (`eslint@^10`) and Node.js `^20.19.0 || ^22.13.0 || >=24`.
+ESLint 9 or 10 (`eslint@^9 || ^10`) and Node.js `>=20`. ESLint 10 itself requires Node.js `^20.19.0 || ^22.13.0 || >=24`.
 
 ## Usage
 

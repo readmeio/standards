@@ -23,7 +23,7 @@ ruleTester.run('prefer-javascript', plugin.rules['prefer-javascript'], {
     { filename: 'file.mjs', code: '/** this is a MJS file */' },
     { filename: 'file.mjsx', code: '/** this is a MJSX file */' },
     {
-      // ESLint 10's RuleTester registers the rule under `rule-to-test/<name>`.
+      // RuleTester registers the rule under `rule-to-test/<name>`.
       filename: 'file.ts',
       code: '/* eslint-disable rule-to-test/prefer-javascript */\nconst value = 1;\n',
     },

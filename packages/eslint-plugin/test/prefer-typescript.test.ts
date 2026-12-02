@@ -23,7 +23,7 @@ ruleTester.run('prefer-typescript', plugin.rules['prefer-typescript'], {
     { filename: 'file.mts', code: '/** this is a MTS file */' },
     { filename: 'file.mtsx', code: '/** this is a MTSX file */' },
     {
-      // ESLint 10's RuleTester registers the rule under `rule-to-test/<name>`.
+      // RuleTester registers the rule under `rule-to-test/<name>`.
       filename: 'file.js',
       code: '/* eslint-disable rule-to-test/prefer-typescript */\nconst value = 1;\n',
     },

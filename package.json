@@ -30,18 +30,10 @@
   },
   "devDependencies": {
     "@changesets/cli": "^3.1.0",
-    "eslint": "^10.0.0",
+    "eslint": "^9.0.0",
     "eslint-plugin-perfectionist": "^5.14.0",
     "prettier": "^3.9.10",
     "turbo": "^2.11.13"
-  },
-  "overrides": {
-    "eslint-plugin-jsx-a11y": {
-      "eslint": "$eslint"
-    },
-    "eslint-plugin-react": {
-      "eslint": "$eslint"
-    }
   },
   "packageManager": "npm@10.9.9"
 }
