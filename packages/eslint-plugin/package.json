@@ -33,7 +33,7 @@
     "update:docs": "npm run build && eslint-doc-generator && npx prettier --write docs/rules/*.md *.md"
   },
   "peerDependencies": {
-    "eslint": "^9.0.0"
+    "eslint": "^9.0.0 || ^10.0.0"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^8.1.2",

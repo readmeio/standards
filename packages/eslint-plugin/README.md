@@ -6,14 +6,19 @@ An ESLint plugin providing custom rules for ReadMe's coding standards.
 
 [![npm](https://img.shields.io/npm/v/eslint-plugin-readme)](https://npm.im/eslint-plugin-readme) [![Build](https://github.com/readmeio/standards/workflows/CI/badge.svg)](https://github.com/readmeio/standards)
 
+## Requirements
+
+ESLint 9 or 10 (`eslint@^9 || ^10`) and Node.js `>=20`. ESLint 10 itself requires Node.js `^20.19.0 || ^22.13.0 || >=24`.
+
 ## Usage
 
-In `.eslintrc` file add the following line:
-
 ```js
-extends: ['plugin:readme/<config>'],
-plugins: ['readme'],
+const readme = require('eslint-plugin-readme');
+
+module.exports = [readme.configs.node];
 ```
+
+The plugin ships flat configs named `esm`, `react`, `typescript`, and `node`. Each one registers the plugin.
 
 ## 📖 Rules
 
