@@ -1,6 +1,6 @@
 {
   "name": "eslint-plugin-readme",
-  "version": "15.0.10",
+  "version": "15.2.0",
   "description": "ESLint plugin providing custom rules for ReadMe's coding standards",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

@@ -1,5 +1,11 @@
 # eslint-plugin-readme
 
+## 15.2.0
+
+### Minor Changes
+
+- 8f77e9f: Support ESLint 10 alongside ESLint 9.
+
 ## 15.0.10
 
 ### Patch Changes
