@@ -8,7 +8,7 @@ export default defineConfig({
     groups: ['type', 'builtin', 'external', 'internal', 'parent', 'sibling', 'index'],
 
     ignoreCase: true,
-    'newlines-between': 'always',
+    newlinesBetween: true,
     order: 'asc',
     sortSideEffects: true,
   },
