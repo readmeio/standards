@@ -1,5 +1,11 @@
 # @readme/oxlint-config
 
+## 15.2.1
+
+### Patch Changes
+
+- adb356e: Use oxfmt's `sortImports.newlinesBetween` boolean. The previous `newlines-between: "always"` key was ignored.
+
 ## 15.1.0
 
 ### Minor Changes

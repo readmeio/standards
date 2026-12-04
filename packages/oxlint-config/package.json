@@ -1,6 +1,6 @@
 {
   "name": "@readme/oxlint-config",
-  "version": "15.1.0",
+  "version": "15.2.1",
   "description": "ReadMe coding standards for projects with Oxlint",
   "homepage": "https://github.com/readmeio/standards#readme",
   "bugs": {
