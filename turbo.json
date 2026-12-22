@@ -5,9 +5,6 @@
       "dependsOn": ["^build"],
       "outputs": ["dist/**"]
     },
-    "@readme/eslint-config#build": {
-      "dependsOn": []
-    },
     "lint": {
       "dependsOn": ["^build"],
       "outputs": []

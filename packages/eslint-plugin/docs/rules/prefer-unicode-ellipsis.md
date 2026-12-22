@@ -13,25 +13,25 @@ We've standardized on representing an ellipsis in our frontend as a Unicode elli
 ## Fail
 
 ```js
-<Notification className={classes['Notification-Save']} color="graphite">
+<Notification className={classes["Notification-Save"]} color="graphite">
   <Spinner />
   &nbsp;Saving...
 </Notification>
 ```
 
 ```js
-console.log('buster...');
+console.log("buster...");
 ```
 
 ## Pass
 
 ```js
-<Notification className={classes['Notification-Save']} color="graphite">
+<Notification className={classes["Notification-Save"]} color="graphite">
   <Spinner />
   &nbsp;Saving…
 </Notification>
 ```
 
 ```js
-console.log('buster…');
+console.log("buster…");
 ```

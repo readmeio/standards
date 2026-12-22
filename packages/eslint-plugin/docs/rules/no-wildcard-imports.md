@@ -11,7 +11,7 @@ Importing libraries as `*` makes treeshaking very difficult as you are loading *
 ## Fail
 
 ```js
-import * as dateFns from 'date-fns';
+import * as dateFns from "date-fns";
 ```
 
 ## Pass
@@ -19,7 +19,7 @@ import * as dateFns from 'date-fns';
 ```js
 /*eslint readme/no-wildcard-imports: ["error", { allow: ['@sentry/node'] }]*/
 
-import * as Sentry from '@sentry/node';
+import * as Sentry from "@sentry/node";
 ```
 
 ## Options

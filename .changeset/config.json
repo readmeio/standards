@@ -3,7 +3,7 @@
   "changelog": "@changesets/cli/changelog",
   "commit": true,
   "fixed": [],
-  "linked": [["eslint-plugin-readme", "@readme/oxlint-config", "@readme/eslint-config"]],
+  "linked": [["eslint-plugin-readme", "@readme/oxlint-config"]],
   "access": "public",
   "baseBranch": "main",
   "updateInternalDependencies": "patch",

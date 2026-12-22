@@ -1,17 +1,16 @@
-import type { ESLint, Linter } from 'eslint';
+import type { ESLint, Linter } from "eslint";
 
-import jsonParseTryCatch from './rules/json-parse-try-catch';
-import noDecoratorsOnPrivateProperties from './rules/no-decorators-on-private-properties';
-import noDualExports from './rules/no-dual-exports';
-import noWildcardImports from './rules/no-wildcard-imports';
-import preferJavascript from './rules/prefer-javascript';
-import preferTypescript from './rules/prefer-typescript';
-import preferUnicodeEllipsis from './rules/prefer-unicode-ellipsis';
+import jsonParseTryCatch from "./rules/json-parse-try-catch";
+import noDecoratorsOnPrivateProperties from "./rules/no-decorators-on-private-properties";
+import noDualExports from "./rules/no-dual-exports";
+import noWildcardImports from "./rules/no-wildcard-imports";
+import preferJavascript from "./rules/prefer-javascript";
+import preferTypescript from "./rules/prefer-typescript";
+import preferUnicodeEllipsis from "./rules/prefer-unicode-ellipsis";
 
 // `require` is used here because `export =` (CommonJS) is incompatible with
 // top-level ESM `import` of JSON modules in TypeScript.
-// eslint-disable-next-line @typescript-eslint/no-require-imports, global-require
-const { name: packageName, version: packageVersion } = require('../package.json') as {
+const { name: packageName, version: packageVersion } = require("../package.json") as {
   name: string;
   version: string;
 };
@@ -25,13 +24,13 @@ const plugin = {
   },
   configs,
   rules: {
-    'json-parse-try-catch': jsonParseTryCatch,
-    'no-decorators-on-private-properties': noDecoratorsOnPrivateProperties,
-    'no-dual-exports': noDualExports,
-    'prefer-javascript': preferJavascript,
-    'prefer-typescript': preferTypescript,
-    'prefer-unicode-ellipsis': preferUnicodeEllipsis,
-    'no-wildcard-imports': noWildcardImports,
+    "json-parse-try-catch": jsonParseTryCatch,
+    "no-decorators-on-private-properties": noDecoratorsOnPrivateProperties,
+    "no-dual-exports": noDualExports,
+    "prefer-javascript": preferJavascript,
+    "prefer-typescript": preferTypescript,
+    "prefer-unicode-ellipsis": preferUnicodeEllipsis,
+    "no-wildcard-imports": noWildcardImports,
   },
 } satisfies ESLint.Plugin;
 
@@ -40,30 +39,30 @@ const plugin = {
 plugin.configs.esm = {
   plugins: { readme: plugin },
   rules: {
-    'readme/no-dual-exports': 'error',
-    'readme/no-wildcard-imports': 'error',
+    "readme/no-dual-exports": "error",
+    "readme/no-wildcard-imports": "error",
   },
 };
 
 plugin.configs.react = {
   plugins: { readme: plugin },
   rules: {
-    'readme/prefer-unicode-ellipsis': 'warn',
-    'readme/no-wildcard-imports': 'error',
+    "readme/prefer-unicode-ellipsis": "warn",
+    "readme/no-wildcard-imports": "error",
   },
 };
 
 plugin.configs.typescript = {
   plugins: { readme: plugin },
   rules: {
-    'readme/no-decorators-on-private-properties': 'error',
+    "readme/no-decorators-on-private-properties": "error",
   },
 };
 
 plugin.configs.node = {
   plugins: { readme: plugin },
   rules: {
-    'readme/json-parse-try-catch': 'error',
+    "readme/json-parse-try-catch": "error",
   },
 };
 

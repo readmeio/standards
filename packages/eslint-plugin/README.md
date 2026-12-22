@@ -13,7 +13,7 @@ ESLint 9 or 10 (`eslint@^9 || ^10`) and Node.js `>=20`. ESLint 10 itself require
 ## Usage
 
 ```js
-const readme = require('eslint-plugin-readme');
+const readme = require("eslint-plugin-readme");
 
 module.exports = [readme.configs.node];
 ```
