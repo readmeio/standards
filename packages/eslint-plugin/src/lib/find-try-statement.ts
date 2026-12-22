@@ -1,4 +1,4 @@
-import type { Rule } from "eslint";
+import type { Rule } from 'eslint';
 
 /**
  * Walks up the AST from `node` looking for an enclosing `TryStatement`.
@@ -11,7 +11,7 @@ export function findTryStatementRange(node: Rule.Node): [number, number] | null 
     return null;
   }
 
-  if (node.parent.type === "TryStatement") {
+  if (node.parent.type === 'TryStatement') {
     // If the node is the catch or finally block itself, it's not protected.
     if (node.parent.handler === node || node.parent.finalizer === node) {
       return null;

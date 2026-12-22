@@ -1,28 +1,28 @@
-import type { Rule } from "eslint";
-import type * as ESTree from "estree";
+import type { Rule } from 'eslint';
+import type * as ESTree from 'estree';
 
-import { getDocURL } from "../lib/utils";
+import { getDocURL } from '../lib/utils';
 
 const rule: Rule.RuleModule = {
   meta: {
-    type: "suggestion",
+    type: 'suggestion',
     docs: {
-      description: "Prefer using a unicode ellipsis (`…`) instead of three periods (`...`).",
-      url: getDocURL("prefer-unicode-ellipsis"),
+      description: 'Prefer using a unicode ellipsis (`…`) instead of three periods (`...`).',
+      url: getDocURL('prefer-unicode-ellipsis'),
     },
-    fixable: "code",
+    fixable: 'code',
   },
   create(context) {
     return {
       /**
        * @example console.log('buster...');
        */
-      "Literal[value=/^(.*)[.]{3}$/im]": (node: Rule.Node) => {
+      'Literal[value=/^(.*)[.]{3}$/im]': (node: Rule.Node) => {
         context.report({
           node,
-          message: "Ellipsis should be written as `…`.",
+          message: 'Ellipsis should be written as `…`.',
           fix(fixer) {
-            return fixer.replaceText(node, (node as ESTree.SimpleLiteral).raw!.replace("...", "…"));
+            return fixer.replaceText(node, (node as ESTree.SimpleLiteral).raw!.replace('...', '…'));
           },
         });
       },
@@ -30,15 +30,15 @@ const rule: Rule.RuleModule = {
       /**
        * @example <Notification>&nbsp;Saving...</Notification>
        */
-      "JSXText[value=/^(.*)[.]{3}$/im]": (node: Rule.Node) => {
+      'JSXText[value=/^(.*)[.]{3}$/im]': (node: Rule.Node) => {
         context.report({
           node,
-          message: "Ellipsis should be written as `…`.",
+          message: 'Ellipsis should be written as `…`.',
           fix(fixer) {
             // JSXText isn't part of the ESTree spec so there's no type for it
             return fixer.replaceText(
               node,
-              (node as unknown as { raw: string }).raw.replace("...", "…"),
+              (node as unknown as { raw: string }).raw.replace('...', '…'),
             );
           },
         });

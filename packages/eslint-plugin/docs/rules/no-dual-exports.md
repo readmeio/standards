@@ -12,7 +12,7 @@ In libraries that support CJS and ESM environments, having a file that has a `de
 
 ```ts
 export interface ReducerOptions {
-  paths?: Record<string, string[] | "*">;
+  paths?: Record<string, string[] | '*'>;
   tags?: string[];
 }
 
@@ -25,7 +25,7 @@ export default function reducer(definition: OASDocument, opts: ReducerOptions = 
 
 ```ts
 export interface ReducerOptions {
-  paths?: Record<string, string[] | "*">;
+  paths?: Record<string, string[] | '*'>;
   tags?: string[];
 }
 

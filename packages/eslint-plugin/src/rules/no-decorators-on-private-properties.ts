@@ -1,7 +1,7 @@
-import type { Rule } from "eslint";
-import type * as ESTree from "estree";
+import type { Rule } from 'eslint';
+import type * as ESTree from 'estree';
 
-import { getDocURL } from "../lib/utils";
+import { getDocURL } from '../lib/utils';
 
 // Decorators are not part of the ESTree spec, so we define the shapes we expect from the AST.
 interface DecoratorNode {
@@ -16,11 +16,11 @@ interface DecoratedClassDeclaration {
 
 const rule: Rule.RuleModule = {
   meta: {
-    type: "problem",
+    type: 'problem',
     docs: {
       description:
-        "Prevent the use of decorators on private properties as they cannot be introspected.",
-      url: getDocURL("no-decorators-on-private-properties"),
+        'Prevent the use of decorators on private properties as they cannot be introspected.',
+      url: getDocURL('no-decorators-on-private-properties'),
     },
   },
   create(context) {
@@ -36,7 +36,7 @@ const rule: Rule.RuleModule = {
        *  }
        * }
        */
-      "ClassDeclaration[decorators.length>0] PrivateIdentifier": (node: Rule.Node) => {
+      'ClassDeclaration[decorators.length>0] PrivateIdentifier': (node: Rule.Node) => {
         // Selector guarantees: PrivateIdentifier → MethodDefinition → ClassBody → ClassDeclaration
         const classDecl = node.parent!.parent!.parent as unknown as DecoratedClassDeclaration;
 
@@ -61,7 +61,7 @@ const rule: Rule.RuleModule = {
        *  }
        * }
        */
-      "Decorator[parent.key.type=PrivateIdentifier]": (node: Rule.Node) => {
+      'Decorator[parent.key.type=PrivateIdentifier]': (node: Rule.Node) => {
         const decorator = (node as unknown as DecoratorNode).expression.callee.name;
 
         context.report({

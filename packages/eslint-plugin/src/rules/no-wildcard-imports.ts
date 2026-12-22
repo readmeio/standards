@@ -1,7 +1,7 @@
-import type { Rule } from "eslint";
-import type * as ESTree from "estree";
+import type { Rule } from 'eslint';
+import type * as ESTree from 'estree';
 
-import { getDocURL } from "../lib/utils";
+import { getDocURL } from '../lib/utils';
 
 interface Options {
   allow: string[];
@@ -10,22 +10,22 @@ interface Options {
 
 const rule: Rule.RuleModule = {
   meta: {
-    type: "problem",
+    type: 'problem',
     docs: {
-      description: "Ban wildcard imports (`import * as something`) from libraries.",
-      url: getDocURL("no-wildcard-imports"),
+      description: 'Ban wildcard imports (`import * as something`) from libraries.',
+      url: getDocURL('no-wildcard-imports'),
     },
     schema: [
       {
-        type: "object",
+        type: 'object',
         additionalProperties: false,
         properties: {
           allow: {
-            type: "array",
+            type: 'array',
             uniqueItems: true,
           },
           message: {
-            type: "string",
+            type: 'string',
           },
         },
       },
@@ -35,7 +35,7 @@ const rule: Rule.RuleModule = {
     const options: Options = {
       allow: [],
       message:
-        "Loading everything out of a library should be avoided because it makes treeshaking difficult and leads to larger bundle sizes.",
+        'Loading everything out of a library should be avoided because it makes treeshaking difficult and leads to larger bundle sizes.',
       ...context.options[0],
     };
 

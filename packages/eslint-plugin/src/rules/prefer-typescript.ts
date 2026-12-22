@@ -1,16 +1,16 @@
-import type { Rule } from "eslint";
-import type * as ESTree from "estree";
+import type { Rule } from 'eslint';
+import type * as ESTree from 'estree';
 
-import path from "node:path";
+import path from 'node:path';
 
-import { getDocURL } from "../lib/utils";
+import { getDocURL } from '../lib/utils';
 
 const rule: Rule.RuleModule = {
   meta: {
-    type: "suggestion",
+    type: 'suggestion',
     docs: {
-      description: "Prefer using TypeScript within a codebase.",
-      url: getDocURL("prefer-typescript"),
+      description: 'Prefer using TypeScript within a codebase.',
+      url: getDocURL('prefer-typescript'),
     },
   },
   create(context) {
@@ -25,7 +25,7 @@ const rule: Rule.RuleModule = {
           // statement keeps a file-level `eslint-disable` comment attached to the error.
           context.report({
             node: program.body[0] ?? node,
-            message: "TypeScript is preferred within this codebase.",
+            message: 'TypeScript is preferred within this codebase.',
           });
         }
       },
