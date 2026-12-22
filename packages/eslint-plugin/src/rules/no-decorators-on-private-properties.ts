@@ -18,8 +18,7 @@ const rule: Rule.RuleModule = {
   meta: {
     type: 'problem',
     docs: {
-      description:
-        'Prevent the use of decorators on private properties as they cannot be introspected.',
+      description: 'Prevent the use of decorators on private properties as they cannot be introspected.',
       url: getDocURL('no-decorators-on-private-properties'),
     },
   },
@@ -40,7 +39,7 @@ const rule: Rule.RuleModule = {
         // Selector guarantees: PrivateIdentifier → MethodDefinition → ClassBody → ClassDeclaration
         const classDecl = node.parent!.parent!.parent as unknown as DecoratedClassDeclaration;
 
-        classDecl.decorators.forEach((dnode) => {
+        classDecl.decorators.forEach(dnode => {
           const decorator = dnode.expression.callee.name;
 
           context.report({

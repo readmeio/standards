@@ -18,21 +18,18 @@ const propertyErrorMessage =
 const classErrorMessage =
   'You should not use decorators on ES6 classes that contain private properties as they cannot be introspected. If `exampleDecorator` does not do any method or property-level introspection then you can safely ignore this rule.';
 
-ruleTester.run(
-  'no-decorators-on-private-properties',
-  plugin.rules['no-decorators-on-private-properties'],
-  {
-    valid: [
-      {
-        code: `
+ruleTester.run('no-decorators-on-private-properties', plugin.rules['no-decorators-on-private-properties'], {
+  valid: [
+    {
+      code: `
 class ExampleClass {
   #methodName() {
     return true;
   }
 }`,
-      },
-      {
-        code: `
+    },
+    {
+      code: `
 class ExampleClass {
   @exampleDecorator()
   buster = true;
@@ -41,9 +38,9 @@ class ExampleClass {
     return true;
   }
 }`,
-      },
-      {
-        code: `
+    },
+    {
+      code: `
 @exampleDecorator()
 class ExampleClass {
   buster = true;
@@ -52,21 +49,21 @@ class ExampleClass {
     return true;
   }
 }`,
-      },
-    ],
-    invalid: [
-      {
-        code: `
+    },
+  ],
+  invalid: [
+    {
+      code: `
 class ExampleClass {
   @exampleDecorator()
   #methodName() {
     return true;
   }
 }`,
-        errors: [{ message: propertyErrorMessage }],
-      },
-      {
-        code: `
+      errors: [{ message: propertyErrorMessage }],
+    },
+    {
+      code: `
 class ExampleClass {
   @exampleDecorator()
   #buster = true;
@@ -75,10 +72,10 @@ class ExampleClass {
     return true;
   }
 }`,
-        errors: [{ message: propertyErrorMessage }],
-      },
-      {
-        code: `
+      errors: [{ message: propertyErrorMessage }],
+    },
+    {
+      code: `
 @exampleDecorator()
 class ExampleClass {
   #buster = true;
@@ -87,8 +84,7 @@ class ExampleClass {
     return true;
   }
 }`,
-        errors: [{ message: classErrorMessage }],
-      },
-    ],
-  },
-);
+      errors: [{ message: classErrorMessage }],
+    },
+  ],
+});

@@ -36,10 +36,7 @@ const rule: Rule.RuleModule = {
           message: 'Ellipsis should be written as `…`.',
           fix(fixer) {
             // JSXText isn't part of the ESTree spec so there's no type for it
-            return fixer.replaceText(
-              node,
-              (node as unknown as { raw: string }).raw.replace('...', '…'),
-            );
+            return fixer.replaceText(node, (node as unknown as { raw: string }).raw.replace('...', '…'));
           },
         });
       },

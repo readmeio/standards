@@ -53,8 +53,7 @@ ruleTester.run('prefer-unicode-ellipsis', plugin.rules['prefer-unicode-ellipsis'
           message: 'Ellipsis should be written as `…`.',
         },
       ],
-      output:
-        '<Notification className={classes[\'Notification-Save\']} color="graphite">&nbsp;Saving…</Notification>',
+      output: '<Notification className={classes[\'Notification-Save\']} color="graphite">&nbsp;Saving…</Notification>',
     },
   ],
 });

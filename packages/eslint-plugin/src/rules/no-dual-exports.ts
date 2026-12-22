@@ -17,7 +17,7 @@ const rule: Rule.RuleModule = {
         const parent = node.parent as ESTree.Program;
         if (!parent?.body) {
           return;
-        } else if (!parent.body.filter((n) => n.type === 'ExportNamedDeclaration').length) {
+        } else if (!parent.body.filter(n => n.type === 'ExportNamedDeclaration').length) {
           return;
         }
 

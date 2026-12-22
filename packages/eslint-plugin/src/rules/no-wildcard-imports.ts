@@ -47,7 +47,7 @@ const rule: Rule.RuleModule = {
        */
       ImportNamespaceSpecifier(node) {
         const isAllowed = options.allow.some(
-          (moduleName) => (node.parent as ESTree.ImportDeclaration).source.value === moduleName,
+          moduleName => (node.parent as ESTree.ImportDeclaration).source.value === moduleName,
         );
         if (!isAllowed) {
           context.report({
