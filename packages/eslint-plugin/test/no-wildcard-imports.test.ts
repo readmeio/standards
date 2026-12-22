@@ -16,7 +16,10 @@ const ruleTester = new RuleTester({
 ruleTester.run('no-wildcard-imports', plugin.rules['no-wildcard-imports'], {
   valid: [
     { name: 'allow default import', code: "import lodash from 'lodash';" },
-    { name: 'allow default import (explicit)', code: "import { default as lodash } from 'lodash';" },
+    {
+      name: 'allow default import (explicit)',
+      code: "import { default as lodash } from 'lodash';",
+    },
     { name: 'allow named import', code: "import { flatten } from 'lodash';" },
     {
       name: 'allow wildcard import if configured',

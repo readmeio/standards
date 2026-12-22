@@ -10,7 +10,7 @@ ReadMe coding standards for all things style-related, specifically CSS and SCSS.
 
 ```sh
 # Install the config as a dev dependency.
-npm install --save-dev @readme/eslint-config
+npm install --save-dev @readme/stylelint-config
 ```
 
 ### Peer dependencies

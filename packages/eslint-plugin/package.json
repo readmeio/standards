@@ -2,48 +2,49 @@
   "name": "eslint-plugin-readme",
   "version": "15.2.0",
   "description": "ESLint plugin providing custom rules for ReadMe's coding standards",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "author": "Jon Ursenbach <jon@ursenba.ch>",
+  "homepage": "https://github.com/readmeio/standards#readme",
+  "bugs": {
+    "url": "https://github.com/readmeio/standards/issues"
+  },
   "license": "ISC",
+  "author": "Jon Ursenbach <jon@ursenba.ch>",
   "repository": {
     "type": "git",
     "url": "git://github.com/readmeio/standards.git",
     "directory": "packages/eslint-plugin"
   },
-  "bugs": {
-    "url": "https://github.com/readmeio/standards/issues"
-  },
-  "homepage": "https://github.com/readmeio/standards#readme",
-  "engines": {
-    "node": ">=20"
-  },
-  "publishConfig": {
-    "access": "public"
-  },
   "files": [
     "dist/",
     "docs/"
   ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc",
-    "lint": "eslint .",
+    "format": "oxfmt",
+    "lint": "oxlint . && oxfmt --check",
     "prepare": "npm run build",
     "test": "vitest run",
-    "update:docs": "npm run build && eslint-doc-generator && npx prettier --write docs/rules/*.md *.md"
-  },
-  "peerDependencies": {
-    "eslint": "^9.0.0 || ^10.0.0"
+    "update:docs": "npm run build && eslint-doc-generator && oxfmt docs/rules/*.md *.md"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^8.1.2",
-    "@eslint/js": "^9.22.0",
-    "@readme/eslint-config": "^15.0.10",
     "@types/estree": "^1.0.11",
     "@types/node": "^26.6.11",
     "@typescript-eslint/parser": "^8.24.1",
     "eslint": "^9.22.0",
     "eslint-doc-generator": "^3.7.1",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "^5.8.3"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0 || ^10.0.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
