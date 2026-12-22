@@ -46,5 +46,8 @@
     "eslint-plugin-you-dont-need-lodash-underscore": "^6.14.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
